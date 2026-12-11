@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qfs"
+version = "0.1.0"
+description = "Quantum Fuzzy Sets — a classical algebraic formalism where every quantum gate has a corresponding fuzzy operator on Type-2 complex membership functions"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+[project.optional-dependencies]
+verify = ["qiskit>=1.0"]
+test = ["pytest>=7.0", "qiskit>=1.0"]
+authors = [
+    {name = "dom_AI", email = "dom@example.com"},
+]
+keywords = ["quantum", "fuzzy", "quantum-computing", "fuzzy-logic", "algebra"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://github.com/dom-AI/qfs"
+Repository = "https://github.com/dom-AI/qfs"
+Issues = "https://github.com/dom-AI/qfs/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["qfs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.tox/
+*.egg-info/
+dist/
+build/
+
+# Project specific
+qfs/vofnq/
+qfs/vofnq.zip
+qfs/run_vofnq_gpu.bat
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Home directory junk (since repo is in ~)
+.agents/
+.bash_history
+.bun/
+.cache/
+.claude.json
+.claude.json.backup
+.claude/
+.codex/
+.commandcode/
+.conda/
+.config/
+.continue/
+.copilot/
+.cursor/
+.docker/
+.dotnet/
+.factory/
+.gemini/
+.grok/
+.hermes/
+.ipython/
+.jupyter/
+.keras/
+.kimi-code/
+.local/
+.matplotlib/
+.nuget/
+.ollama/
+.omp/
+.openclaude/
+.openclaw/
+.orca/
+.pi/
+.pinokio/
+.python_history
+.ssh/
+.streamlit/
+.triton/
+.vscode-shared/
+.wslconfig
+.zshrc
+3D Objects/
+AMDRM_Install.log
+AppData/
+Claude Setup.exe
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+NTUSER.DAT*
+ntuser.dat*
+ntuser.ini
+Nowy folder*/
+OneDrive/
+OpenJarvis/
+Pictures/
+Proton Drive/
+Saved Games/
+Searches/
+Videos/
+*.log
+*.pdf
+*.zip
+*.exe
+*.bat
+benchmark_results/
+credentials.json
+data/
+docker/
+gogcli_*.zip
+npp.*.zip
+pdf_downloader/
+scikit_learn_data/
+slime_mold_algorithm/
+tmp_test_*.py
+xai/

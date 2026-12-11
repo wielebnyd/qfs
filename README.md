@@ -1,0 +1,91 @@
+# Quantum Fuzzy Sets (QFS)
+
+A self-contained algebraic formalism where **every quantum gate has a corresponding fuzzy operator** acting on Type-2 complex-valued membership functions. No QPU required — the formalism *is* a classical computable logic that preserves quantum structure (superposition, interference, entanglement).
+
+## Quickstart
+
+```python
+from qfs import basis_qfs, h, cnot, measure_all, bell_state
+
+# Create |00⟩
+qfs = basis_qfs(2, (0, 0))
+
+# Hadamard on qubit 0 (MSB)
+qfs = h(qfs, 0)
+
+# CNOT(0, 1)
+qfs = cnot(qfs, 0, 1)
+
+# Measure
+probs = measure_all(qfs)
+print(probs)  # {(0, 0): 0.5, (1, 1): 0.5}
+
+# Or use built-in examples
+qfs = bell_state()  # |Φ⁺⟩ = (|00⟩ + |11⟩)/√2
+```
+
+## Core Concepts
+
+| Concept | QFS Representation |
+|---------|-------------------|
+| **Membership function** | `μ(x, u) = r(x,u)·e^{iφ(x,u)}` — complex-valued, Type-2 (`u ∈ [0,1]` = phase resolution) |
+| **Quantum state** | `QFS = dict[tuple[int], Callable[[float], complex]]` — sparse in basis `x`, functional in `u` |
+| **Gates** | Pure functions `QFS → QFS` (H, Rx, Rz, S, T, CNOT, CZ) |
+| **Superposition** | Pointwise linear combination in ℂ — interference is automatic |
+| **Measurement** | Born rule as defuzzification: `P(x) = ∫ |μ(x,u)|² du` |
+
+## Installation
+
+```bash
+pip install numpy qiskit
+# Qiskit only needed for verification; core QFS uses only NumPy
+```
+
+## API
+
+### Core Algebra (`qfs.algebra`)
+- **Types**: `QFS`, `MembershipFn`
+- **States**: `basis_qfs(n, x)`, `zero_qfs(n)`, `normalize(qfs)`, `is_normalized(qfs)`
+- **1-qubit gates**: `h(qfs, q)`, `rx(qfs, q, θ)`, `rz(qfs, q, θ)`, `s(qfs, q)`, `t(qfs, q)`
+- **2-qubit gates**: `cnot(qfs, ctrl, tgt)`, `cz(qfs, q1, q2)`
+- **Composition**: `tensor([qfs1, qfs2])`, `superpose([(α, qfs1), (β, qfs2)])`
+- **Measurement**: `measure(qfs, qubits)`, `measure_all(qfs)`
+
+### Examples (`qfs.examples`)
+- `bell_state()` → |Φ⁺⟩
+- `ghz_state(n)` → n-qubit GHZ
+- `grover_2q(marked=(1,1))` → Grover 2-qubit
+- `qft_3q()` → 3-qubit QFT
+- `chsh_value(qfs)` → CHSH violation (returns ≈ 2.828 for Bell state)
+
+### Verification (`qfs.verify`)
+- `qfs_to_statevector(qfs, n)` — exact reconstruction at u=1
+- `statevector_to_qfs(sv, n)` — exact conversion
+- `random_qfs(n)` — Haar-random QFS for testing
+
+## Verification
+
+All gates numerically match Qiskit's statevector simulator to 1e-12:
+
+```bash
+pytest tests/ -v
+```
+
+## Formalism Reference
+
+See `docs/specs/specs/2026-12-11-quantum-fuzzy-sets-formalism-design.md` for:
+- Mathematical definitions (Sec 5)
+- Gate algebra (Sec 5.2)
+- Interference & superposition axioms (Sec 5.3)
+- Entanglement measure (Sec 5.4)
+- Born rule as defuzzification (Sec 5.5)
+
+---
+
+## Author
+
+**Dr inż. Dawid Ewald** (PhD Eng.)  
+prof. PBS — Faculty of Telecommunications, Computer Science and Electrical Engineering  
+Department of Intelligent Systems  
+Bydgoszcz University of Science and Technology  
+[wtiie.pbs.edu.pl](https://wtiie.pbs.edu.pl)
