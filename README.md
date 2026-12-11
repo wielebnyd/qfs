@@ -37,9 +37,19 @@ qfs = bell_state()  # |Φ⁺⟩ = (|00⟩ + |11⟩)/√2
 ## Installation
 
 ```bash
-pip install numpy qiskit
-# Qiskit only needed for verification; core QFS uses only NumPy
+# From GitHub (latest release)
+pip install git+https://github.com/wielebnyd/qfs.git@v0.1.0
+
+# From PyPI (when published)
+pip install qfs
+
+# Development install (editable, with test deps)
+git clone https://github.com/wielebnyd/qfs.git
+cd qfs
+pip install -e .[test]
 ```
+
+**Requirements:** Python 3.10+, NumPy 1.24+ (core), Qiskit 1.0+ (optional, for verification/examples)
 
 ## API
 
