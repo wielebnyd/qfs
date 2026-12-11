@@ -12,11 +12,8 @@ requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.24",
 ]
-[project.optional-dependencies]
-verify = ["qiskit>=1.0"]
-test = ["pytest>=7.0", "qiskit>=1.0"]
 authors = [
-    {name = "dom_AI", email = "dom@example.com"},
+    {name = "Dawid Ewald", email = "dawid.ewald@pbs.edu.pl"},
 ]
 keywords = ["quantum", "fuzzy", "quantum-computing", "fuzzy-logic", "algebra"]
 classifiers = [
@@ -31,10 +28,14 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Mathematics",
 ]
 
+[project.optional-dependencies]
+verify = ["qiskit>=1.0"]
+test = ["pytest>=7.0", "qiskit>=1.0"]
+
 [project.urls]
-Homepage = "https://github.com/dom-AI/qfs"
-Repository = "https://github.com/dom-AI/qfs"
-Issues = "https://github.com/dom-AI/qfs/issues"
+Homepage = "https://github.com/wielebnyd/qfs"
+Repository = "https://github.com/wielebnyd/qfs"
+Issues = "https://github.com/wielebnyd/qfs/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
