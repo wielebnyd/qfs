@@ -1,0 +1,15 @@
+# CODEOWNERS - wszyscy pliki
+* @wielebnyd
+
+# Dokumentacja
+/docs/ @wielebnyd
+
+# Kod źródłowy
+/qfs/ @wielebnyd
+/tests/ @wielebnyd
+
+# Eksperymenty
+/qfs_experiment/ @wielebnyd
+
+# Dokumentacja
+/docs/ @wielebnyd
