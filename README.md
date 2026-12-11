@@ -6,6 +6,7 @@
 ![Speed](https://img.shields.io/badge/Bell%20state-0.02ms-orange)
 ![Accuracy](https://img.shields.io/badge/Qiskit%20match-1e--12-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Pilot%20Research-yellow)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25096747-blue)](https://doi.org/10.5281/zenodo.25096747)
 
 ---
 
