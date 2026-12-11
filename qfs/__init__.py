@@ -1,7 +1,7 @@
 # qfs/__init__.py
 from qfs.algebra import (
     QFS, MembershipFn,
-    h, rx, rz, s, t,
+    h, rx, ry, rz, s, t,
     cnot, cz,
     tensor, superpose,
     measure, measure_all,
@@ -12,7 +12,7 @@ from qfs.verify import qfs_to_statevector, statevector_to_qfs, random_qfs
 
 __all__ = [
     'QFS', 'MembershipFn',
-    'h', 'rx', 'rz', 's', 't',
+    'h', 'rx', 'ry', 'rz', 's', 't',
     'cnot', 'cz',
     'tensor', 'superpose',
     'measure', 'measure_all',

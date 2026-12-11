@@ -70,6 +70,12 @@ def rx(qfs: QFS, qubit: int, theta: float) -> QFS:
     s = -1j * np.sin(theta / 2)
     return _apply_1q(qfs, qubit, lambda a, b: (c * a + s * b, s * a + c * b))
 
+# Ry
+def ry(qfs: QFS, qubit: int, theta: float) -> QFS:
+    c = np.cos(theta / 2)
+    s = np.sin(theta / 2)
+    return _apply_1q(qfs, qubit, lambda a, b: (c * a - s * b, s * a + c * b))
+
 # S, T (match Qiskit exactly: diag(1, i) and diag(1, e^{iπ/4}))
 def s(qfs: QFS, qubit: int) -> QFS:
     return _apply_1q(qfs, qubit, lambda a, b: (a, 1j * b))
