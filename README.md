@@ -78,27 +78,19 @@ QFS builds on and significantly extends prior work in **Complex Fuzzy Sets (CFS)
 
 ---
 
-## 🎯 Jak to PRZEZENTOWAĆ / How to PRESENT
+## 🎯
 
-### A. Dla Fizyków Kwantowych / For Quantum Physicists (hook: "bez QPU")
+### A. Dla Fizyków Kwantowych / For Quantum Physicists ( "bez QPU")
 > *"Run Grover, QFT, VQE on your laptop in 0.1ms. Match Qiskit to 1e-12. No queue, no credits, no noise."*
 
-### B. Dla Informatyków / Fuzzy Logic (hook: "nowa algebra")
+### B. Dla Informatyków / Fuzzy Logic ("nowa algebra")
 > *"Every quantum gate = fuzzy operator. Interference = complex arithmetic. Born rule = defuzzification. Full gate algebra closed-form."*
 
-### C. Dla ML / VQE (hook: "szybsze eksperymenty")
+### C. Dla ML / VQE ("szybsze eksperymenty")
 > *"Prototype VQE ansatz in 0.1ms vs 10s on Qiskit. Iterate 1000x faster. No QPU needed."*
 
 ### D. Dla Grantów / Recenzentów (hook: "luka naukowa")
 > *"First complete gate algebra in Type-2 complex fuzzy logic with native interference and 1e-12 verification vs quantum mechanics."*
-
----
-
-## 📋 Gotowy "Elevator Pitch" (2 zdania / 2 sentences)
-
-**Dla Fizyków / For Physicists:** *"QFS lets you run quantum algorithms on your laptop in 0.1ms with 1e-12 fidelity to Qiskit — no QPU, no queue, no noise. Interference and Born rule emerge natively from complex fuzzy membership functions."*
-
-**Dla Informatyków / For Computer Scientists:** *"Every quantum gate is a fuzzy operator on Type-2 complex membership functions. Interference emerges natively from complex arithmetic. Born rule is defuzzification. 30/30 tests pass at 1e-12 vs Qiskit."*
 
 ---
 
