@@ -2,7 +2,18 @@
 
 > Ostatnia aktualizacja: 2026-12-11  
 > Wersja QFS: v0.1.0  
-> Commit: `043dcaf`
+> Commit: `b170991`
+
+---
+
+## 🏆 TL;DR — Najważniejsze
+
+> **QFS jest SZYBKIE i POPRAWNE**
+>
+> - ✅ **30/30 testów przechodzi** — wszystkie bramki match Qiskit do **1e-12**
+> - ⚡ **Bell state: 0.02 ms** | QFT 3q: **0.12 ms** | GHZ 4q: **0.02 ms**
+> - 🎯 **Grover 2q = 100% sukces** na stanie oznaczonym
+> - 🧠 Interferencja kwantowa = **natywna arytmetyka zespolona** w μ(x,u)
 
 ---
 
