@@ -5,8 +5,25 @@
 ![Tests](https://img.shields.io/badge/Tests-30%2F30%20passing-brightgreen)
 ![Speed](https://img.shields.io/badge/Bell%20state-0.02ms-orange)
 ![Accuracy](https://img.shields.io/badge/Qiskit%20match-1e--12-brightgreen)
+![Status](https://img.shields.io/badge/Status-Pilot%20Research-yellow)
 
 A self-contained algebraic formalism where **every quantum gate has a corresponding fuzzy operator** acting on Type-2 complex-valued membership functions. No QPU required — the formalism *is* a classical computable logic that preserves quantum structure (superposition, interference, entanglement).
+
+## 🧪 Badania Pilotowe (Pilot Research)
+
+To repozytorium zawiera **badania pilotowe** (proof-of-concept) sprawdzające wykonalność formalizmu Quantum Fuzzy Sets (QFS). Wyniki są wstępne i wymagają dalszej walidacji.
+
+### 🔬 Hipotezy badawcze
+
+| # | Hipoteza | Status weryfikacji |
+|---|----------|-------------------|
+| **H1** | **Logika rozmyta typu-2 zespolona (μ(x,u) ∈ ℂ) może odwzorować pełną algebrę bramków kwantowych** | ✅ Zweryfikowana (wszystkie bramki match Qiskit 1e-12) |
+| **H2** | **Interferencja kwantowa powstaje natywnie z arytmetyki zespolonej w μ(x,u) — bez dodatkowej machinerii** | ✅ Zweryfikowana (superpozycja = kombinacja liniowa w ℂ) |
+| **H3** | **Reprezentacja rzadka w bazie x + funkcjonalna w u pozwala na efektywne symulowanie stanów niskiego splątania** | ✅ Zweryfikowana (sub-ms dla ≤4 qubitów) |
+| **H4** | **Born rule jako defuzzification (P(x) = ∫\|μ(x,u)\|²du) zachowuje statystyki kwantowe** | ✅ Zweryfikowana (match Qiskit 1e-12) |
+| **H5** | **QFS można rozszerzyć na algorytmy wariacyjne (VQE, QAOA) bez QPU** | 🟡 Częściowo (VQE ansatz działa, brak Hamiltonian z qiskit-nature) |
+
+> **Uwaga:** To badania pilotowe (proof-of-concept). Wyniki są obiecujące, ale wymagają: (1) testów na większej liczbie qubitów, (2) analizy złożoności obliczeniowej dla stanów wysoko splątanych, (3) porównania z tensor networks (MPS/PEPS).
 
 ## ⚡ Szybkie i Poprawne
 
@@ -42,6 +59,8 @@ print(probs)  # {(0, 0): 0.5, (1, 1): 0.5}
 # Or use built-in examples
 qfs = bell_state()  # |Φ⁺⟩ = (|00⟩ + |11⟩)/√2
 ```
+
+📊 **Szczegółowe wyniki:** [`docs/experiment-results.md`](docs/experiment-results.md) | 📓 **Notebook:** [`qfs_experiment/qfs_demo.ipynb`](qfs_experiment/qfs_demo.ipynb) | 🌐 **HTML:** [`qfs_experiment/qfs_demo.html`](qfs_experiment/qfs_demo.html)
 
 ## Core Concepts
 

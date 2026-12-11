@@ -2,7 +2,13 @@
 
 > Ostatnia aktualizacja: 2026-12-11  
 > Wersja QFS: v0.1.0  
-> Commit: `b170991`
+> Commit: `da25066`
+
+---
+
+## 🔬 Kontekst badawczy
+
+To **badania pilotowe** (proof-of-concept) werifikujące hipotezy formalizmu QFS. Pełna lista hipotez i status: [`README.md#-hipotezy-badawcze`](https://github.com/wielebnyd/qfs#-hipotezy-badawcze).
 
 ---
 
