@@ -46,6 +46,28 @@ jobs:
       - name: Run ruff
         run: ruff check qfs/ tests/
 
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install docs dependencies
+        run: |
+          pip install markdown-link-check markdownlint-cli
+      - name: Check markdown links (English)
+        run: |
+          find docs/en -name "*.md" -exec markdown-link-check {} \;
+      - name: Check markdown links (Polish)
+        run: |
+          find docs/pl -name "*.md" -exec markdown-link-check {} \;
+      - name: Lint markdown (English)
+        run: |
+          markdownlint docs/en/**/*.md
+      - name: Lint markdown (Polish)
+        run: |
+          markdownlint docs/pl/**/*.md
+
   build:
     runs-on: ubuntu-latest
     needs: [test, lint]

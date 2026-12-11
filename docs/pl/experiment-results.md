@@ -8,7 +8,7 @@
 
 ## 🔬 Kontekst badawczy
 
-To **badania pilotowe** (proof-of-concept) werifikujące hipotezy formalizmu QFS. Pełna lista hipotez i status: [`README.md#-hipotezy-badawcze`](https://github.com/wielebnyd/qfs#-hipotezy-badawcze).
+To **badania pilotowe** (proof-of-concept) weryfikujące hipotezy formalizmu QFS. Pełna lista hipotez i status: [`README.md#-hipotezy-badawcze`](../../README.md#-hipotezy-badawcze).
 
 ---
 
@@ -78,7 +78,7 @@ Pomiar: `time.perf_counter()`, Python 3.12, Windows, CPU standardowy laptop.
 1. **Pełna zgodność numeryczna** — QFS reprodukuje kwantową mechanikę do precyzji maszynowej (1e-12 vs Qiskit)
 2. **Interferencja jest natywna** — Powstaje z arytmetyki zespolonej w funkcjach przynależności μ(x,u), bez dodatkowego kodu
 3. **Brak QPU** — Wszystkie algorytmy działają czysto klasycznie na CPU
-4. **Wydajność** — Sub-milisekundowe czasy dla obwodów do ~4 qubitów
+3. **Wydajność** — Sub-milisekundowe czasy dla obwodów do ~4 qubitów
 4. **Skalowalność** — Reprezentacja rzadka w bazie x + funkcjonalna w u pozwala na efektywne reprezentowanie stanów niskiego splątania
 
 ---
@@ -104,12 +104,12 @@ jupyter lab qfs_demo.ipynb
 ```
 
 Lub przeglądaj HTML bezpośrednio:  
-https://github.com/wielebnyd/qfs/blob/master/qfs_experiment/qfs_demo.html
+[../../qfs_experiment/qfs_demo.html](../../qfs_experiment/qfs_demo.html)
 
 ---
 
 ## 🔗 Linki
 
-- **Repozytorium:** https://github.com/wielebnyd/qfs
-- **Notebook (HTML):** https://github.com/wielebnyd/qfs/blob/master/qfs_experiment/qfs_demo.html
-- **Dokumentacja QFS:** `docs/specs/2026-12-11-quantum-fuzzy-sets-formalism-design.md`
+- **Repozytorium:** [https://github.com/wielebnyd/qfs](https://github.com/wielebnyd/qfs)
+- **Notebook (HTML):** [../../qfs_experiment/qfs_demo.html](../../qfs_experiment/qfs_demo.html)
+- **Dokumentacja QFS:** [`../specs/2026-12-11-quantum-fuzzy-sets-formalism-design.md`](../specs/2026-12-11-quantum-fuzzy-sets-formalism-design.md)
