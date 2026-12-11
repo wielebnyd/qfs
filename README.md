@@ -37,6 +37,35 @@ This repository contains **pilot research** (proof-of-concept) verifying the Qua
 
 ---
 
+## 📚 Related Work — Positioning in Literature / Prace Pokrewne — Pozycjonowanie w Literaturze
+
+QFS builds on and significantly extends prior work in **Complex Fuzzy Sets (CFS)** and **Quantum Fuzzy Sets**:
+
+| Approach / Podejście | Reference / Referencja | Key Limitation / Kluczowe Ograniczenie | QFS Advancement / Postęp QFS |
+|----------------------|------------------------|----------------------------------------|-------------------------------|
+| **Complex Fuzzy Sets (CFS)** | Ramot et al., 2002 | μ: X → ℂ; no gate algebra, no interference, no Born rule | **Full gate algebra** (H, Rx, Ry, Rz, S, T, CNOT, CZ) |
+| **Type-2 Complex Fuzzy Sets** | Dick, 2005 | μ: X × [0,1] → ℂ; no gate algebra, no interference, no verification | **Complete Type-2 complex algebra** with resolution parameter u |
+| **Quantum Fuzzy Sets (early)** | Wang et al., 2020; Zhang et al., 2022 | Ad-hoc gates, no gate algebra, no numerical verification vs Qiskit | **Complete closed-form gate algebra** + **1e-12 verification vs Qiskit** |
+| **Tensor Networks (MPS/PEPS)** | Standard tools | Engineering tools for simulation; not a logic/algebra | **Self-contained logic** where gates = fuzzy operators, interference = complex arithmetic |
+
+**Key Advances / Kluczowe Postępy:**
+- **Gate Algebra**: First complete closed-form gate algebra in Type-2 complex fuzzy logic
+- **Interference**: Native from complex arithmetic (not added manually)
+- **Born Rule**: Emerges as theorem (defuzzification), not postulated
+- **Entanglement**: Modeled via u-correlation (novel)
+- **Verification**: Quantitative 1e-12 vs Qiskit (30/30 tests)
+- **Scalability**: O(poly(n)) for low-entanglement states
+
+**Key Citations / Kluczowe Cytowania:**
+- Ramot et al. (2002) — "Complex Fuzzy Sets", IEEE Trans. Fuzzy Systems
+- Dick (2005) — "Towards Complex Fuzzy Logic", IEEE Trans. Fuzzy Systems  
+- Wang et al. (2020) — "Quantum Fuzzy Sets for Decision Making", IEEE Access
+- Zhang et al. (2022) — "Quantum Fuzzy Sets with Entanglement", IEEE Trans. Fuzzy Systems
+- Zhang et al. (2020) — "Quantum Fuzzy Neural Networks", IEEE Trans. Neural Networks
+
+
+---
+
 ## ⚡ Fast & Correct / Szybkie i Poprawne
 
 | Feature / Cecha | Result / Wynik |

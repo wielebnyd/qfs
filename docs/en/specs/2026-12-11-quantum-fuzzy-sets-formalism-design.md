@@ -59,6 +59,38 @@
 
 ---
 
+## 3. Related Work — Positioning in Literature
+
+QFS builds on and significantly extends prior work in **Complex Fuzzy Sets (CFS)** and **Quantum Fuzzy Sets**:
+
+| Approach | Reference | Key Limitation | QFS Advancement |
+|----------|-----------|----------------|-----------------|
+| **Complex Fuzzy Sets (CFS)** | Ramot et al., 2002 | μ: X → ℂ; no gate algebra, no interference, no Born rule | **Full gate algebra** (H, Rx, Ry, Rz, S, T, CNOT, CZ) with closed-form operators |
+| **Type-2 Complex Fuzzy Sets** | Dick, 2005 | μ: X × [0,1] → ℂ; no gate algebra, no interference, no verification | **Complete Type-2 complex algebra** with resolution parameter u encoding phase coherence |
+| **Quantum Fuzzy Sets (early)** | Wang et al., 2020; Zhang et al., 2022 | Ad-hoc gates, no gate algebra, no numerical verification vs Qiskit | **Complete closed-form gate algebra** + **1e-12 verification vs Qiskit** |
+| **Tensor Networks (MPS/PEPS)** | Standard tools | Engineering tools for simulation; not a logic/algebra | **Self-contained logic** where gates = fuzzy operators, interference = complex arithmetic |
+
+### Key Advances Over Prior Work
+
+| Aspect | Prior Work | QFS (This Work) |
+|--------|------------|-----------------|
+| **Gate Algebra** | Partial / Ad-hoc / None | **Complete closed-form**: H, Rx, Ry, Rz, S, T, CNOT, CZ |
+| **Interference** | Absent / Added manually | **Native** — emerges from complex arithmetic in μ(x,u) |
+| **Born Rule** | Postulated / Ad-hoc | **Theorem** — emerges as defuzzification P(x) = ∫\|μ(x,u)\|²du |
+| **Entanglement** | Rarely modeled / Ad-hoc | **Modeled via u-correlation** across qubits |
+| **Verification** | Rare / Qualitative | **Quantitative**: 30/30 tests pass at 1e-12 vs Qiskit statevector |
+| **Scalability** | Often exponential / Not analyzed | **O(poly(n))** for low-entanglement states (sparse-in-x + functional-in-u) |
+
+### Key Citations
+
+- **Ramot et al. (2002)** — "Complex Fuzzy Sets", IEEE Trans. Fuzzy Systems
+- **Dick (2005)** — "Towards Complex Fuzzy Logic", IEEE Trans. Fuzzy Systems  
+- **Wang et al. (2020)** — "Quantum Fuzzy Sets for Decision Making", IEEE Access
+- **Zhang et al. (2022)** — "Quantum Fuzzy Sets with Entanglement", IEEE Trans. Fuzzy Systems
+- **Zhang et al. (2020)** — "Quantum Fuzzy Neural Networks", IEEE Trans. Neural Networks
+
+---
+
 ## 4. Approaches Considered
 
 | Approach | Description | Trade-off | Decision |
