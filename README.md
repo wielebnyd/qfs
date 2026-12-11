@@ -255,6 +255,10 @@ Department of Intelligent Systems
 Bydgoszcz University of Science and Technology  
 [wtiie.pbs.edu.pl](https://wtiie.pbs.edu.pl)
 
+Citation
+[1]Dawid Ewald, (PhD Eng.), prof. PBs, wielebnyd/qfs: Quantum Fuzzy Sets (QFS). (Dec. 11, 2026). Zenodo. doi: 10.5281/zenodo.25096747.
+https://doi.org/10.5281/zenodo.25096747
+
 ---
 
 ## ⭐ Star History
